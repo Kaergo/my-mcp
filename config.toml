@@ -1,0 +1,20 @@
+[mcp_servers]
+
+[mcp_servers.obsidian-mcp]
+command = "cmd"
+args = ["/c", "npx", "-y", "mcp-obsidian", "D:\\ProgramData\\obsidian\\my-major"]
+enabled = false
+
+[mcp_servers.zotero-mcp]
+url = "http://127.0.0.1:23120/mcp"
+http_headers = { "Content-Type" = "application/json" }
+enabled = false
+
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"
+enabled = false
+
+[mcp_servers.mineru]
+url = "https://mcp.mineru.net/mcp"
+bearer_token_env_var = "MINERU_API_TOKEN"
+enabled = true
